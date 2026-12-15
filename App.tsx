@@ -3,32 +3,32 @@ import { View, Text, Button, Alert } from 'react-native';
 export default function App() {
   return (
     <View>
-      <Text>TECNICO SALESIANO</Text>
-      <Text>¡Bienvenidos! Nos alegra recibirte en nuestra comunidad educativa.</Text>
+      <Text>Mi agenda</Text>
+      <Text>Estudiante de TECNICO SALESIANO</Text>
       <Button
-        title="Oferta académica"
+        title="Clases"
         onPress={() =>
           Alert.alert(
-            'Oferta académica',
-            'Informatica UETS'
+            'Clases',
+            'Tienes tus clases programadas de lunes a viernes en TECNICO SALESIANO.'
           )
         }
       />
       <Button
-        title="Horarios"
+        title="Actividades"
         onPress={() =>
           Alert.alert(
-            'Horarios',
-            'Lunes a viernes de 07:00 a 14:30.'
+            'Actividades',
+            'Revisa tus talleres, prácticas y entregas pendientes de la semana.'
           )
         }
       />
       <Button
-        title="Contacto"
+        title="Recordatorios"
         onPress={() =>
           Alert.alert(
-            'Contacto',
-            '0992016776'
+            'Recordatorios',
+            'No olvides revisar avisos importantes y fechas de evaluación.'
           )
         }
       />
